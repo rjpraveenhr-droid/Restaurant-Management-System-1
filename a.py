@@ -84,9 +84,13 @@ class RestaurantOrderManagement :
             # Show error if no items are ordered
             messagebox.showerror("Error", "Please order at least one item.")
 
-            root = tk.Tk() 
-            app = RestaurantOrderManagement(root)
-            root.geometry("800x600")
-            root.mainloop()    
+        
 
+root = tk.Tk()
+root.title("Restaurant Management System")
+root.geometry("800x600")
+
+# Your widgets and other code go here
+
+root.mainloop()
 
